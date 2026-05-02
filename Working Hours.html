@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<HTML>
+    <head>
+        <title> Working Hours - Pizza Planet Lab </title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            @font-face {
+                font-family: 'Changa One';
+                font-style: normal;
+                font-weight: 400;
+                src: url(Changa_One/ChangaOne-Regular.ttf);
+            }
+            @font-face {
+                font-family: 'Changa One italic';
+                font-style: normal;
+                font-weight: 400;
+                src: url(Changa_One/ChangaOne-Italic.ttf);
+            }
+            @font-face {
+                font-family: 'Fjalla One';
+                font-style: normal;
+                font-weight: 400;
+                src: url(Fjalla_One/FjallaOne-Regular.ttf);
+            }
+            
+            body {
+                background: linear-gradient(to bottom, #652F06 0%, #853a08 100%);
+                width: 99%;
+                height: 110vh;
+                margin: 0;
+                padding: 20px 0;
+            }
+
+            h2 {
+                text-align: center;
+                font-family: 'Changa One';
+                color: rgb(221, 190, 12);
+                font-size: 46px;
+                -webkit-text-stroke: #803e0b 1px;
+                margin-top: 10px;
+                margin-bottom: 10px;
+            }
+
+            p.description {
+                font-family: 'Changa One italic';
+                color: rgb(0, 0, 0);
+                text-align: center;
+                font-size: 18px;
+                background: linear-gradient(to right, #6e562b00 0%, #d0900f96 50%, #6e562b00 100%);
+                padding: 5px 0;
+            }
+
+            p.section-title {
+                font-weight: bold; 
+                font-size: 30px; 
+                font-family: 'Fjalla One'; 
+                text-align: center;
+                color: #853a08; 
+                -webkit-text-stroke: #f4b94c 0.05px; 
+                text-decoration: underline #e07f00cc;
+                margin-top: 40px;
+                margin-bottom: 30px;
+            }
+
+            table.hours-table {
+                margin: 0 auto;
+                border-collapse: collapse;
+                width: 50%;
+                min-width: 400px;
+                background-color: #6e572b56;
+                border: 3px solid rgb(221, 190, 12);
+                box-shadow: 0px 0px 15px 2px rgba(193, 158, 19, 0.4);
+            }
+
+            table.hours-table th, table.hours-table td {
+                border: 2px solid rgb(181, 155, 12);
+                padding: 15px 20px;
+                text-align: center;
+            }
+
+            table.hours-table th {
+                font-family: 'Fjalla One';
+                font-size: 26px;
+                background-color: rgba(133, 58, 8, 0.8);
+                color: rgb(221, 190, 12);
+                text-transform: uppercase;
+                letter-spacing: 2px;
+            }
+
+            table.hours-table td {
+                font-family: 'Changa One';
+                font-size: 22px;
+                color: rgb(221, 190, 12);
+                transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+            }
+
+            table.hours-table tr:hover td {
+                background-color: #d0900f96;
+                color: rgb(0, 0, 0);
+            }
+
+            a.nav-link {
+                display: block;
+                text-align: center;
+                margin-top: 40px;
+                font-family: 'Changa One italic';
+                font-size: 20px;
+                color: rgb(221, 190, 12);
+                text-decoration: none;
+                transition: transform 0.2s ease, text-shadow 0.2s ease;
+            }
+
+            a.nav-link:hover {
+                transform: scale(1.05);
+                text-shadow: 0px 0px 8px rgb(221, 190, 12);
+            }
+        </style>
+    </head>
+    <body>
+        <h2> Pizza Planet Lab </h2>
+        <p class="description"> The laboratory is open for experiments during the following hours </p>
+        
+        <hr style="border: 3px solid rgb(77, 27, 0); width: 80%; margin: 20px auto;">
+        
+        <p class="section-title"> LAB HOURS </p>
+
+        <table class="hours-table">
+            <thead>
+                <tr>
+                    <th>Day</th>
+                    <th>Operating Hours</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Sunday</td>
+                    <td>12:00 PM - 11:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Monday</td>
+                    <td>12:00 PM - 11:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Tuesday</td>
+                    <td>12:00 PM - 11:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Wednesday</td>
+                    <td>12:00 PM - 11:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Thursday</td>
+                    <td>12:00 PM - 1:00 AM</td>
+                </tr>
+                <tr>
+                    <td>Friday</td>
+                    <td>1:00 PM - 2:00 AM</td>
+                </tr>
+                <tr>
+                    <td>Saturday</td>
+                    <td>1:00 PM - 1:00 AM</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <a href="index.html" class="nav-link"> ← Return to the Main Menu </a>
+
+    </body>
+</HTML>
